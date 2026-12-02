@@ -1,53 +1,37 @@
-# Hola soy Nizar Azouaoui 👋
- <img align="right" src="https://wallpapers.com/images/high/kirby-pictures-4gbv5rkrkcs806br.webp" 
-    width=15%> 
-Soy *aprendiz de programador*, actual mente curso en 1º de Daw en el instituto de [**IES Luis Vives Leganes**](https://www.iesluisvives.es/), mi objetivo es comvertirme en un gran programador aprendiendo distintas herrameintas y lenguajes para conseguir ser un full stack versatil y eficiente. 
+# Hola, soy Nizar Azouaoui 👋
 
-Me interesa mucho el mundo de la tecnologia💻, me encanta viajar ✈️, jugar videojuegos 🎮, ver series 🎥, aprender idiomas 📖 y todo el mundo artistico 🖌️. Soy un chico apañado 💪😎
- 
-## Contacto
-<p align="center">
-En caso de querer contactar conmigo estas son mis redes sociales 😊
-</p>
-<p align= "center">
-    <a href="https://github.com/NizarSaidi" target="_blank">
-        <img loading="lazy" src="https://distreau.com/github.svg" 
-    height="40">
-    </a> 
-    <a href="https://www.linkedin.com/in/NizarAzouaouiSaidi/" target="_blank">
-        <img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/768px-LinkedIn_logo_initials.png" 
-    height="40">
-    </a> 
-    <a href="https://www.instagram.com/_nini001_/" target="_blank">
-        <img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1000px-Instagram_logo_2022.svg.png" 
-    height="40">
-    </a> 
-    <a href="https://www.youtube.com/@vegetta777" target="_blank">
-        <img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Youtube_logo.png" 
-    height="40">
-    </a>  
+Estudiante de **2.º de Desarrollo de Aplicaciones Web** en el [IES Luis Vives](https://www.iesluisvives.es/) (Leganés).
+Me centro en el **backend con C# y .NET**, sin dejar de lado el frontend, con el objetivo de convertirme en un desarrollador **full stack** versátil.
+
+- 🔭 Ahora mismo trabajo en APIs REST con **ASP.NET Core** y **Razor Pages**
+- 🌱 Estoy aprendiendo **Docker** y despliegue de aplicaciones web
+- 🎓 Termino el ciclo en junio de 2027 y busco **prácticas y mi primera oportunidad** como desarrollador
+- 🌍 Español (nativo) · Inglés (B2) · Árabe (B1) · Japonés (aprendiendo)
+
+## 🛠️ Tecnologías
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js,git,github,docker,kotlin,mongodb,vscode,linux" />
 </p>
 
-# Herramientas 🛠️
+| Área | Tecnologías |
+|---|---|
+| Backend | C#, .NET, ASP.NET Core, APIs REST, LINQ, testing |
+| Frontend | HTML, CSS, JavaScript, Razor Pages |
+| Datos | SQL, MongoDB, JSON, XML |
+| Herramientas | Git, GitHub, Docker, Rider, VS Code |
 
-  Las tecnologias que he usado y aprendido hasta ahora. En proceso de aprender mas 😎
+## 🚀 Proyectos destacados
 
-| Herramientas usadas    |
-|:----------------------:|
-|<img loading="lazy" src="https://resources.jetbrains.com/storage/products/company/brand/logos/Kotlin_icon.png" height="40"><img loading="lazy" src="https://distreau.com/github.svg" height="40"> <img loading="lazy" src="https://i.imgur.com/Ox9hu1N.png" height="40"> <img loading="lazy" src="https://user-images.githubusercontent.com/674621/71187801-14e60a80-2280-11ea-94c9-e56576f76baf.png" height="40">|
-|<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/512px-HTML5_logo_and_wordmark.svg.png" height="40"> <img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/1200px-CSS3_logo_and_wordmark.svg.png" height="40"> <img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Logo_C_sharp.svg/1200px-Logo_C_sharp.svg.png" height="40"> <img loading="lazy" src="https://cdn.worldvectorlogo.com/logos/mongodb-icon-1.svg" height="40"> <img loading="lazy" src="[https://cdn.worldvectorlogo.com/logos/mongodb-icon-1.svg](https://iconape.com/xampp-logo-logo-icon-svg-png.html)" height="40">|
+| Proyecto | Descripción |
+|---|---|
+| [AccidentesMadrid](https://github.com/NizarSaidi/AccidentesMadrid) | Análisis de datos de accidentes de tráfico comparando LINQ, PLINQ y DataFrame, con tests y Docker |
+| [ApiFunkos](https://github.com/NizarSaidi/ApiFunkos) + [Funkos-RazorPages](https://github.com/NizarSaidi/Funkos-RazorPages) | API REST con interfaz web en ASP.NET Core y Razor Pages |
 
-<!--
-**NizarSaidi/NizarSaidi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎮 Fuera del código
 
-Here are some ideas to get you started:
+Me encanta viajar ✈️, los videojuegos 🎮, las series 🎥, aprender idiomas 📖 y el mundo artístico 🖌️.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Contacto
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nizar_Azouaoui-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nizarazouaouisaidi/)
